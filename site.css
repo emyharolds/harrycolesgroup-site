@@ -34,7 +34,7 @@ a { color: var(--accent); }
 .card p { color: var(--text-2); margin: 0 0 12px; }
 .product-mark { border-radius: 11px; display: block; }
 .muted-card { background: transparent; border-style: dashed; }
-.muted-card h3 { margin-top: 0; }
+.card h3:first-child { margin-top: 0; }
 address { font-style: normal; }
 .small { font-size: 0.92rem; color: var(--text-2); }
 .foot { padding-top: 24px; padding-bottom: 40px; color: var(--text-2); font-size: 0.9rem; border-top: 1px solid var(--border); }
