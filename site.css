@@ -1,0 +1,41 @@
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --text: #1b2230;
+  --text-2: #586174;
+  --accent: #1e3a5f;
+  --accent-2: #c8902e;
+  --border: #e4e6ea;
+  --radius: 12px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #11151c; --surface: #181e27; --text: #e7eaf0; --text-2: #a2abba; --accent: #8fb3e0; --border: #2a3240; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+a { color: var(--accent); }
+.top, main, .foot { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 20px; padding-bottom: 20px; }
+.logo { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 650; font-size: 1.1rem; }
+.top nav { display: flex; gap: 20px; }
+.top nav a { color: var(--text-2); text-decoration: none; }
+.top nav a:hover { color: var(--text); }
+.hero { padding: 64px 0 48px; max-width: 700px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 18px; }
+.hero p { font-size: 1.15rem; color: var(--text-2); margin: 0 0 28px; }
+.button { display: inline-block; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 10px; text-decoration: none; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .button { color: #11151c; } }
+.section { padding: 32px 0; border-top: 1px solid var(--border); }
+.section h2 { font-size: 1.5rem; margin: 0 0 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+.card h3 { margin: 10px 0 8px; font-size: 1.2rem; }
+.card p { color: var(--text-2); margin: 0 0 12px; }
+.product-mark { border-radius: 11px; display: block; }
+.muted-card { background: transparent; border-style: dashed; }
+.muted-card h3 { margin-top: 0; }
+address { font-style: normal; }
+.small { font-size: 0.92rem; color: var(--text-2); }
+.todo { background: #fff3c4; color: #6b4e00; padding: 0 4px; border-radius: 4px; }
+.foot { padding-top: 24px; padding-bottom: 40px; color: var(--text-2); font-size: 0.9rem; border-top: 1px solid var(--border); }
